@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exaltus World - Multilingual Call Center</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+  body{background:#f5f5f5;color:#222;scroll-behavior:smooth;}
+  header{background:#0D47A1;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 50px;position:sticky;top:0;z-index:1000;}
+  .logo{font-weight:bold;font-size:22px;display:flex;align-items:center;gap:8px;}
+  .logo span{color:#4CAF50;font-size:20px;}
+  nav a{color:white;margin:0 12px;text-decoration:none;font-weight:500;transition:0.3s;}
+  nav a:hover{color:#4CAF50;}
+  section{padding:80px 12%;text-align:center;scroll-margin-top:70px;position:relative;}
+  /* HERO video */
+  .hero{color:white;overflow:hidden;height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+  .hero video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;}
+  .hero h1{font-size:3em;margin-bottom:15px;animation:fadeInUp 1s;}
+  .hero p{font-size:1.3em;margin-bottom:30px;animation:fadeInUp 1.2s;}
+  .btn{background:#4CAF50;padding:12px 28px;border-radius:6px;color:white;text-decoration:none;transition:0.3s;animation:fadeInUp 1.4s;}
+  .btn:hover{background:#43A047;}
+  .cards{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;margin-top:40px;}
+  .card{background:white;border-radius:10px;padding:30px;width:280px;box-shadow:0 3px 10px rgba(0,0,0,0.1);transition:0.3s;}
+  .card:hover{transform:translateY(-5px);}
+  .card h3{color:#0D47A1;margin-bottom:10px;}
+  .page-header{background:#0D47A1;color:white;padding:70px 20px;border-radius:6px;margin-bottom:40px;}
+  .form{display:flex;flex-direction:column;gap:15px;margin:40px auto;width:90%;max-width:500px;}
+  .form input,.form textarea{padding:12px;border-radius:5px;border:1px solid #ccc;font-size:1em;}
+  .form button{background:#0D47A1;color:white;border:none;padding:12px;border-radius:5px;cursor:pointer;transition:0.3s;}
+  .form button:hover{background:#4CAF50;}
+  footer{background:#0D47A1;color:white;text-align:center;padding:18px;margin-top:40px;}
+  a.mail-link,a.tel-link{color:#0D47A1;text-decoration:none;font-weight:bold;}
+  a.mail-link:hover,a.tel-link:hover{color:#4CAF50;}
+  .badge-live{display:inline-block;background:#4CAF50;color:white;padding:8px 20px;border-radius:25px;font-weight:bold;margin:20px 0;animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.05);}}
+  @keyframes fadeInUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+  /* Anim services */
+  .card{opacity:0;transform:translateY(20px);animation:cardFade 0.8s forwards;}
+  .card:nth-child(1){animation-delay:0.2s;}
+  .card:nth-child(2){animation-delay:0.4s;}
+  .card:nth-child(3){animation-delay:0.6s;}
+  .card:nth-child(4){animation-delay:0.8s;}
+  @keyframes cardFade{to{opacity:1;transform:translateY(0);}}
+  @media(max-width:768px){header{flex-direction:column;padding:20px;}.cards{flex-direction:column;align-items:center;}.hero h1{font-size:2em;}.hero p{font-size:1em;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🌍 Exaltus World <span>•</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#careers">Careers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <video autoplay muted loop>
+    <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+  </video>
+  <h1>Your Trusted Multilingual Call Center</h1>
+  <p>Connecting people, solving problems, and building trust across languages.</p>
+  <div class="badge-live">🟢 Live 24/7</div>
+  <a href="#contact" class="btn">Get in Touch</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="page-header"><h1>About Us</h1></div>
+  <p>Exaltus World is a professional call center based in Haiti, delivering multilingual support solutions to international clients.</p>
+  <br />
+  <h2>Our Mission</h2>
+  <p>To empower companies with reliable, high-quality communication services in every language.</p>
+  <br />
+  <h2>Our Vision</h2>
+  <p>To become a global leader in outsourcing excellence, proudly representing Haitian professionalism worldwide.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="page-header"><h1>Our Services</h1></div>
+  <div class="cards">
+    <div class="card"><h3>Customer Support</h3><p>24/7 bilingual assistance to help brands maintain strong relationships with customers.</p></div>
+    <div class="card"><h3>Technical Assistance</h3><p>Professional troubleshooting and product guidance from trained agents.</p></div>
+    <div class="card"><h3>Sales & Lead Generation</h3><p>Helping your brand grow with effective outbound marketing strategies.</p></div>
+    <div class="card"><h3>Virtual Assistance</h3><p>Dedicated agents to manage emails, scheduling, and back-office tasks.</p></div>
+  </div>
+</section>
+
+<!-- CAREERS -->
+<section id="careers">
+  <div class="page-header"><h1>Join Our Team</h1></div>
+  <p>Grow with a global call center that values your skills and ambition.</p>
+  <form class="form">
+    <input type="text" placeholder="Full Name" required />
+    <input type="email" placeholder="Email Address" required />
+    <input type="text" placeholder="Position Interested In" required />
+    <textarea placeholder="Tell us about yourself" required></textarea>
+    <button type="submit">Submit Application</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="page-header"><h1>Contact Us</h1></div>
+  <p>Let’s connect — we’re here to help your business grow.</p>
+  <div class="form">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </div>
+  <br />
+  <p><b>Emails:</b> 
+    <a href="mailto:exaltusworld@proton.me" class="mail-link">exaltusworld@proton.me</a> | 
+    <a href="mailto:worldexaltus@gmail.com" class="mail-link">worldexaltus@gmail.com</a> | 
+    <a href="mailto:pierreizai019@gmail.com" class="mail-link">pierreizai019@gmail.com</a>
+  </p>
+  <p><b>Phone:</b> 
+    <a href="tel:+50940845939" class="tel-link">+509 4084 5939</a> | 
+    <a href="tel:+50946844706" class="tel-link">+509 4684 4706</a>
+  </p>
+  <p><b>WhatsApp:</b> <
